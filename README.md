@@ -1,5 +1,9 @@
 # Agentic Coding Design Patterns
 
+> **Reference fork.** This is `alexvlasov`'s fork of [mokevnin/agentic-coding-design-patterns](https://github.com/mokevnin/agentic-coding-design-patterns). The book and patterns originate from that upstream project and its contributors; they are not an original work by the fork owner.
+>
+> The upstream documentation is preserved below. For current content and contributions, start with the upstream repository and its online book.
+
 A catalog of patterns in the spirit of the "Gang of Four" (GoF) about **how a
 developer works with an AI agent when writing code**. It is a book built from
 markdown with [Honkit](https://github.com/honkit/honkit) (a GitBook fork), with
